@@ -1,0 +1,95 @@
+accessible.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+</head>
+<body>
+ 
+  <!-- Skip link: the first item reached by the Tab key -->
+  <a href="#main">Skip to main content</a>
+ 
+  <header>
+    <h1>Chitkara Student Portal</h1>
+  </header>
+ 
+  <nav aria-label="Main navigation">
+    <a href="#main" aria-current="page">Home</a> |
+    <a href="#campus">Campus</a> |
+    <a href="#contact-form">Contact Us</a>
+  </nav>
+  <hr>
+ 
+  <main id="main">
+ 
+    <section aria-labelledby="campus">
+      <h2 id="campus">Our Campus</h2>
+      <img src="campus.jpg" width="400"
+           alt="Students walking in front of the main academic block of the university">
+      <p>
+        The campus offers modern laboratories, a central library and sports facilities.
+        <a href="https://www.chitkara.edu.in" target="_blank" rel="noopener">Visit the official university website (opens in a new tab)</a>
+      </p>
+    </section>
+    <hr>
+ 
+    <section aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact Us</h2>
+      <p id="required-note">Fields marked with * are required. If a field is empty, the browser will announce an error when you press Send Message.</p>
+ 
+      <form id="contact-form" action="#" method="post" aria-describedby="required-note">
+ 
+        <fieldset>
+          <legend>Your Details</legend>
+ 
+          <p>
+            <label for="fname">Full name *</label><br>
+            <input type="text" id="fname" name="fname" required aria-required="true"
+                   autocomplete="name">
+          </p>
+          <p>
+            <label for="mail">E-mail address *</label><br>
+            <input type="email" id="mail" name="mail" required aria-required="true"
+                   aria-describedby="mail-hint" autocomplete="email"><br>
+            <small id="mail-hint">Example: name@example.com</small>
+          </p>
+        </fieldset>
+ 
+        <fieldset>
+          <legend>Preferred contact method</legend>
+          <input type="radio" id="m-mail" name="method" value="mail" checked>
+          <label for="m-mail">E-mail</label>
+          <input type="radio" id="m-phone" name="method" value="phone">
+          <label for="m-phone">Phone</label>
+        </fieldset>
+ 
+        <p>
+          <label for="dept">Department</label><br>
+          <select id="dept" name="dept">
+            <option>Computer Science &amp; Engineering</option>
+            <option>Electronics &amp; Communication</option>
+          </select>
+        </p>
+ 
+        <p>
+          <label for="query">Your message *</label><br>
+          <textarea id="query" name="query" rows="4" cols="40" required aria-required="true"
+                    aria-describedby="query-hint"></textarea><br>
+          <small id="query-hint">Please write at least 10 characters.</small>
+        </p>
+ 
+        <p><button type="submit">Send Message</button></p>
+      </form>
+    </section>
+ 
+  </main>
+ 
+  <footer>
+    <hr>
+    <p>&copy; 2026 Chitkara University</p>
+  </footer>
+ 
+</body>
+</html>

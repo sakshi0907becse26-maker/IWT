@@ -1,0 +1,146 @@
+css_styling.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling | Sakshi</title>
+ 
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+ 
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            color: darkblue;
+            font-family: Arial, sans-serif;
+        }
+ 
+        p {
+            font-size: 18px;
+            color: #333333;
+        }
+ 
+        .highlight {
+            background-color: lightyellow;
+            padding: 5px;
+        }
+ 
+        #main-heading {
+            text-align: center;
+            color: darkgreen;
+        }
+    </style>
+</head>
+ 
+<body>
+    <header>
+        <h1 id="main-heading" style="font-family: Georgia, serif;">
+            Introduction to CSS
+        </h1>
+        <p style="text-align: center;">
+            Prepared by Sakshi (Roll No. 2610990907)
+        </p>
+    </header>
+ 
+    <hr>
+ 
+    <main>
+        <section>
+            <h2>1. What is CSS?</h2>
+            <p>
+                CSS stands for Cascading Style Sheets. It is used
+                to style HTML elements and improve the appearance
+                of web pages.
+            </p>
+        </section>
+ 
+        <section>
+            <h2>2. Types of CSS</h2>
+ 
+            <article>
+                <h3>Inline CSS</h3>
+                <p style="color: red; font-size: 16px;">
+                    This paragraph uses inline CSS to change its
+                    color and font size.
+                </p>
+            </article>
+ 
+            <article>
+                <h3>Internal CSS</h3>
+                <p class="highlight">
+                    This paragraph uses internal CSS defined inside
+                    the style element in the head section.
+                </p>
+            </article>
+ 
+            <article>
+                <h3>External CSS</h3>
+                <p class="external">
+                    This paragraph uses external CSS from style.css.
+                </p>
+            </article>
+        </section>
+ 
+        <section>
+            <h2>3. CSS Selectors</h2>
+            <p>
+                Element selectors target HTML elements, class
+                selectors target elements with a class, and ID
+                selectors target a specific element.
+            </p>
+        </section>
+ 
+        <section>
+            <h2>4. Colors, Units and Typography</h2>
+            <p style="font-size: 20px; color: purple;">
+                This text demonstrates font size in pixels and
+                a named color.
+            </p>
+ 
+            <p class="highlight">
+                CSS supports colors, units, font families,
+                text alignment and other styling properties.
+            </p>
+        </section>
+    </main>
+ 
+    <footer>
+        <hr>
+        <p class="footer-text">
+            &copy; 2026 | Chitkara University | Introduction to
+            Web Technology
+        </p>
+    </footer>
+</body>
+</html>
+style.css
+/* External CSS */
+ 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6fc;
+    margin: 20px;
+}
+ 
+header {
+    background-color: lightblue;
+    padding: 15px;
+}
+ 
+h3 {
+    color: darkred;
+    font-size: 20px;
+}
+ 
+.external {
+    color: darkgreen;
+    font-size: 18px;
+    font-family: Georgia, serif;
+}
+ 
+.footer-text {
+    text-align: center;
+    font-size: 14px;
+    color: gray;
+}

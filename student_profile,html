@@ -1,0 +1,110 @@
+student_profile.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+ 
+    <style>
+        /* Element selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #333333;
+            margin: 20px;
+        }
+ 
+        /* Element selector */
+        h1 {
+            color: navy;
+            text-align: center;
+        }
+ 
+        /* Class selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            border: 2px solid lightblue;
+        }
+ 
+        /* ID selector */
+        #student-name {
+            color: darkgreen;
+            text-align: center;
+        }
+ 
+        /* Attribute selector */
+        input[type="email"] {
+            background-color: lightyellow;
+            padding: 8px;
+        }
+ 
+        /* Combined selector */
+        .profile p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+ 
+        /* Specificity demonstration */
+        p {
+            color: blue;
+        }
+ 
+        .highlight {
+            color: red;
+        }
+ 
+        #special {
+            color: purple;
+        }
+ 
+        /* Inheritance demonstration */
+        .details {
+            color: darkslategray;
+        }
+    </style>
+</head>
+ 
+<body>
+    <header>
+        <h1>Student Profile</h1>
+    </header>
+ 
+    <main>
+        <section class="profile">
+            <h2 id="student-name">Sakshi</h2>
+ 
+            <p><strong>Roll Number:</strong> 2610990907</p>
+            <p><strong>Course:</strong> B.Tech CSE</p>
+            <p><strong>University:</strong> Chitkara University</p>
+ 
+            <h3>Contact Information</h3>
+            <p>Email:</p>
+            <input type="email" value="student@example.com" readonly>
+ 
+            <h3>CSS Selector Examples</h3>
+ 
+            <p>This paragraph uses an element selector.</p>
+ 
+            <p class="highlight">
+                This paragraph uses a class selector.
+            </p>
+ 
+            <p id="special" class="highlight">
+                This paragraph demonstrates CSS specificity.
+            </p>
+ 
+            <div class="details">
+                <p>This paragraph demonstrates inheritance.</p>
+            </div>
+        </section>
+    </main>
+ 
+    <footer>
+        <p style="text-align: center;">
+            &copy; 2026 Student Profile | IWT Practical
+        </p>
+    </footer>
+</body>
+</html>
