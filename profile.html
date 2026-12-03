@@ -1,49 +1,199 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Personal Profile - Sakshi</title>
+    <title>My Biodata</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eeeeee;
+        }
+
+        .resume {
+            width: 800px;
+            margin: 30px auto;
+            display: flex;
+            background-color: white;
+            box-shadow: 0 0 10px gray;
+        }
+
+        /* Left Section */
+        .left {
+            width: 30%;
+            background-color: #3f4648;
+            color: white;
+            padding: 30px;
+        }
+
+        .photo {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            display: block;
+            margin: auto;
+        }
+
+        .left h2 {
+            border-bottom: 2px solid white;
+            padding-bottom: 8px;
+            margin-top: 35px;
+        }
+
+        .left p {
+            line-height: 1.7;
+        }
+
+        /* Right Section */
+        .right {
+            width: 70%;
+            padding: 40px;
+            color: #444;
+        }
+
+        .right h1 {
+            font-size: 35px;
+            margin-bottom: 5px;
+        }
+
+        .right h3 {
+            color: #777;
+            font-weight: normal;
+            letter-spacing: 2px;
+        }
+
+        .line {
+            width: 60px;
+            border-bottom: 3px solid #3f4648;
+            margin: 20px 0;
+        }
+
+        .right h2 {
+            color: #3f4648;
+            margin-top: 30px;
+        }
+
+        .right p {
+            line-height: 1.6;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #eeeeee;
+        }
+    </style>
 </head>
+
 <body>
-  <!-- Main heading of the profile page -->
-  <h1>Personal Profile: Sakshi</h1>
-  <hr>
- 
-  <h2>About Me</h2>
-  <p>
-    My name is <strong>Sakshi</strong> (Roll No. 2610990907, iAlpha - Group 15).
-    I am a first-year student of
-    <em>B.E. Computer Science &amp; Engineering</em> at
-    <u>Chitkara University</u>. I like <mark>web development</mark>
-    and problem solving.
-  </p>
- 
-  <h2>Academic Details</h2>
-  <h3>Course</h3>
-  <p>Introduction to Web Technologies (26CSE0106)</p>
-  <h3>Semester</h3>
-  <p>1st Semester, Session 2026-2027</p>
- 
-  <h2>Skills</h2>
-  <p>
-    <b>Languages:</b> HTML5, C, Python<br>
-    <b>Tools:</b> VS Code, Chrome Developer Tools
-  </p>
- 
-  <h2>Formula Example (sub / sup)</h2>
-  <p>Water is H<sub>2</sub>O and the area of a square is a<sup>2</sup>.</p>
-  <p><small>Note: This page is created for lab practice.</small></p>
- 
-  <h2>Contact and Links</h2>
-  <p>
-    E-mail: <a href="mailto:yourname@example.com">yourname@example.com</a><br>
-    University website:
-    <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a><br>
-    Learn HTML:
-    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN HTML Docs</a><br>
-    <a href="#top">Go to top</a>
-  </p>
- 
-  <!-- End of the page -->
+
+<div class="resume">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+
+        <img src="c:\Users\HP\Downloads\profile.jpg" class="photo">
+
+        <h2>CONTACT</h2>
+
+        <p>📞 +91 12345 67890</p>
+        <p>✉️ sakshi@gmail.com</p>
+        <p>📍 Punjab, India</p>
+
+        <h2>SKILLS</h2>
+
+        <p>• HTML</p>
+        <p>• Python</p>
+        <p>• C Programming</p>
+        <p>• Communication</p>
+
+        <h2>HOBBIES</h2>
+
+        <p>• Music</p>
+        <p>• Sports</p>
+        <p>• Travelling</p>
+
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+
+        <h1>SAKSHI CHAUDHARY</h1>
+
+        <h3>STUDENT</h3>
+
+        <div class="line"></div>
+
+        <h2>PROFILE</h2>
+
+        <p>
+            I am a hardworking and enthusiastic student with an interest
+            in computer programming and web development. I am always
+            interested in learning new skills and improving my knowledge.
+        </p>
+
+
+        <h2>EDUCATION</h2>
+
+        <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Year</th>
+                <th>Percentage</th>
+            </tr>
+
+            <tr>
+                <td>10th</td>
+                <td>2022</td>
+                <td>_____</td>
+            </tr>
+
+            <tr>
+                <td>12th</td>
+                <td>2024</td>
+                <td>_____</td>
+            </tr>
+
+            <tr>
+                <td>Graduation</td>
+                <td>2027</td>
+                <td>_____</td>
+            </tr>
+        </table>
+
+
+        <h2>EXPERIENCE</h2>
+
+        <p>
+            <b>Student / Fresher</b>
+        </p>
+
+        <p>
+            Currently developing skills in HTML, CSS, Python and
+            C programming.
+        </p>
+
+
+        <h2>DECLARATION</h2>
+
+        <p>
+            I hereby declare that the information given above is true
+            and correct to the best of my knowledge.
+        </p>
+
+    </div>
+
+</div>
+
 </body>
 </html>

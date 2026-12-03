@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-elements</title>
+
+    <style>
+        /* ---------- Common Styling ---------- */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 25px;
+            background-color: #f0f3f8;
+            color: #222;
+        }
+
+        h1 {
+            text-align: center;
+            color: #172554;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: #1e3a8a;
+        }
+
+        .box {
+            background-color: white;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 22px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        code {
+            background-color: #e2e8f0;
+            padding: 3px 7px;
+            border-radius: 4px;
+            color: #be123c;
+        }
+
+        /* ---------- 1. ::before ---------- */
+        .tip::before {
+            content: "Suggestion: ";
+            color: green;
+            font-weight: bold;
+        }
+
+        /* ---------- 2. ::after ---------- */
+        .abc::after {
+            content: " *";
+            color: red;
+            font-weight: bold;
+        }
+
+        /* ---------- 3. ::first-letter ---------- */
+        .drop-cap::first-letter {
+            font-size: 48px;
+            font-weight: bold;
+            color: darkblue;
+            float: left;
+            line-height: 1;
+            margin-right: 8px;
+        }
+
+        /* ---------- 4. ::first-line ---------- */
+        .intro::first-line {
+            font-weight: bold;
+            color: purple;
+        }
+
+        /* ---------- 5. ::selection ---------- */
+        .highlight::selection {
+            background-color: rgb(255, 238, 50);
+            color: rgb(215, 28, 3);
+        }
+
+        /* ---------- 6. ::marker ---------- */
+        .fruits li::marker {
+            color: rgb(54, 88, 202);
+            font-size: 22px;
+        }
+
+        /* ---------- Input Styling ---------- */
+        input {
+            padding: 12px;
+            width: 100%;
+            border: 1px solid #94a3b8;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        /* ---------- 7. ::placeholder ---------- */
+        input::placeholder {
+            color: teal;
+            font-style: italic;
+        }
+
+        /* ---------- Bonus: ::after Decoration ---------- */
+        .underline::after {
+            content: "";
+            display: block;
+            width: 70px;
+            height: 5px;
+            background-color: orange;
+            margin-top: 5px;
+            border-radius: 5px;
+        }
+
+        /* ---------- Responsive Design ---------- */
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            .box {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo-elements</h1>
+
+    <div class="box">
+        <p>
+            A <strong>pseudo-element</strong> lets you style a specific
+            <em>part</em> of an element, or add something before or after
+            its content, without writing extra HTML.
+        </p>
+
+        <p>
+            Syntax:
+            <code>selector::pseudo-element { property: value; }</code>
+        </p>
+    </div>
+
+    <!-- 1. BEFORE -->
+    <div class="box">
+        <h2>1. ::before</h2>
+
+        <p class="tip">
+            Save your file before refreshing the browser.
+        </p>
+
+        <p>
+            The word "Suggestion:" is added by CSS.
+            It is not typed in the HTML.
+        </p>
+    </div>
+
+    <!-- 2. AFTER -->
+    <div class="box">
+        <h2>2. ::after</h2>
+
+        <p class="abc">Student Name</p>
+
+        <p>
+            The red star is added by CSS after the text.
+        </p>
+    </div>
+
+    <!-- 3. FIRST LETTER -->
+    <div class="box">
+        <h2>3. ::first-letter</h2>
+
+        <p class="drop-cap">
+            Cascading Style Sheets control how a web page looks.
+            Here, only the first letter of this paragraph is made
+            large and blue, like the opening letter of a chapter
+            in a storybook.
+        </p>
+    </div>
+
+    <!-- 4. FIRST LINE -->
+    <div class="box">
+        <h2>4. ::first-line</h2>
+
+        <p class="intro">
+            Only the first line of this paragraph is bold and purple.
+            Try making your browser window narrower or wider.
+            The amount of styled text changes, because the browser
+            decides where the first line ends.
+        </p>
+    </div>
+
+    <!-- 5. SELECTION -->
+    <div class="box">
+        <h2>5. ::selection</h2>
+
+        <p class="highlight">
+            Select this sentence with your mouse to see a
+            coloured highlight.
+        </p>
+    </div>
+
+    <!-- 6. MARKER -->
+    <div class="box">
+        <h2>6. ::marker</h2>
+
+        <ul class="fruits">
+            <li>Mango</li>
+            <li>Banana</li>
+            <li>Guava</li>
+        </ul>
+
+        <p>
+            Only the bullets are coloured, not the text.
+        </p>
+    </div>
+
+    <!-- 7. PLACEHOLDER -->
+    <div class="box">
+        <h2>7. ::placeholder</h2>
+
+        <input
+            type="text"
+            placeholder="Type your name here"
+            aria-label="Your name"
+        >
+    </div>
+
+    <!-- BONUS -->
+    <div class="box">
+        <h2 class="underline">Bonus: Decoration</h2>
+
+        <p>
+            The short orange line under the heading is made
+            using <code>::after</code>.
+        </p>
+    </div>
+
+    <!-- KEY POINTS -->
+    <div class="box">
+        <h2>Key Points to Remember</h2>
+
+        <ul>
+            <li>
+                <code>::before</code> and <code>::after</code>
+                need the <code>content</code> property.
+            </li>
+
+            <li>
+                Pseudo-elements use two colons (<code>::</code>).
+            </li>
+
+            <li>
+                Pseudo-classes, such as <code>:hover</code>,
+                use one colon (<code>:</code>).
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>

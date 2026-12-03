@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Diet for Fit Body & Glowing Skin</title>
+
+    <style>
+        /* ---------- Common Styling ---------- */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 25px;
+            background-color: #f0f7f1;
+            color: #26352a;
+        }
+
+        h1 {
+            text-align: center;
+            color: #226b43;
+        }
+
+        h2 {
+            color: #328354;
+        }
+
+        .box {
+            background-color: white;
+            border: 1px solid #a8d5b5;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        code {
+            background-color: #e4f3e8;
+            padding: 3px 6px;
+            border-radius: 4px;
+            color: #267346;
+        }
+
+        /* ---------- 1. ::before ---------- */
+        .tip::before {
+            content: "Healthy Tip: ";
+            color: green;
+            font-weight: bold;
+        }
+
+        /* ---------- 2. ::after ---------- */
+        .abc::after {
+            content: " ★";
+            color: orange;
+            font-weight: bold;
+        }
+
+        /* ---------- 3. ::first-letter ---------- */
+        .drop-cap::first-letter {
+            font-size: 48px;
+            font-weight: bold;
+            color: darkgreen;
+            float: left;
+            line-height: 1;
+            margin-right: 8px;
+        }
+
+        /* ---------- 4. ::first-line ---------- */
+        .intro::first-line {
+            font-weight: bold;
+            color: #328354;
+        }
+
+        /* ---------- 5. ::selection ---------- */
+        .highlight::selection {
+            background-color: #b7edbd;
+            color: #14532d;
+        }
+
+        /* ---------- 6. ::marker ---------- */
+        .foods li::marker {
+            color: #2e9857;
+            font-size: 22px;
+        }
+
+        /* ---------- Input Styling ---------- */
+        input {
+            padding: 12px;
+            width: 100%;
+            border: 1px solid #9bc9a8;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        /* ---------- 7. ::placeholder ---------- */
+        input::placeholder {
+            color: teal;
+            font-style: italic;
+        }
+
+        /* ---------- Bonus: ::after ---------- */
+        .underline::after {
+            content: "";
+            display: block;
+            width: 75px;
+            height: 5px;
+            background-color: #65b87d;
+            margin-top: 5px;
+            border-radius: 5px;
+        }
+
+        /* ---------- Responsive Design ---------- */
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            .box {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1> Healthy Diet for Fit Body & Glowing Skin</h1>
+
+    <div class="box">
+        <p>
+            A <strong>healthy diet</strong> provides essential nutrients,
+            protein, vitamins and minerals that support fitness,
+            energy and healthy-looking skin.
+        </p>
+
+        <p>
+            CSS Syntax:
+            <code>selector::pseudo-element { property: value; }</code>
+        </p>
+    </div>
+
+    <!-- 1. BEFORE -->
+    <div class="box">
+        <h2>1. Morning Routine</h2>
+
+        <p class="tip">
+            Start your day with a glass of water and a balanced breakfast.
+        </p>
+
+        <ul class="foods">
+            <li>Water</li>
+            <li>Oats with milk</li>
+            <li>Fruit such as apple or papaya</li>
+            <li>Almonds and walnuts</li>
+        </ul>
+    </div>
+
+    <!-- 2. AFTER -->
+    <div class="box">
+        <h2>2. Protein-Rich Foods</h2>
+
+        <p class="abc">Protein is important for muscles and overall health</p>
+
+        <ul class="foods">
+            <li>Paneer</li>
+            <li>Greek yogurt or curd</li>
+            <li>Chana and rajma</li>
+            <li>Dal and soy chunks</li>
+            <li>Milk and protein powder</li>
+        </ul>
+    </div>
+
+    <!-- 3. FIRST LETTER -->
+    <div class="box">
+        <h2>3. Foods for Glowing Skin</h2>
+
+        <p class="drop-cap">
+            Eating a variety of fruits and vegetables gives your body
+            vitamins, minerals and antioxidants. Include carrots,
+            oranges, papaya, tomatoes, spinach and cucumber in your
+            daily meals.
+        </p>
+    </div>
+
+    <!-- 4. FIRST LINE -->
+    <div class="box">
+        <h2>4. Balanced Lunch</h2>
+
+        <p class="intro">
+            A balanced lunch should contain protein, carbohydrates
+            and vegetables. Choose dal, roti, rice, curd and seasonal
+            vegetables for a nutritious meal.
+        </p>
+    </div>
+
+    <!-- 5. SELECTION -->
+    <div class="box">
+        <h2>5. Healthy Eating Habits</h2>
+
+        <p class="highlight">
+            Eat regular balanced meals, drink enough water,
+            include fruits and vegetables and avoid frequently
+            replacing meals with junk food.
+        </p>
+
+        <p>
+            Select the sentence above to see the special highlight effect.
+        </p>
+    </div>
+
+    <!-- 6. MARKER -->
+    <div class="box">
+        <h2>6. Daily Healthy Food Checklist</h2>
+
+        <ul class="foods">
+            <li>Eat a protein-rich breakfast.</li>
+            <li>Include vegetables in lunch.</li>
+            <li>Eat at least two servings of fruit.</li>
+            <li>Include nuts and seeds.</li>
+            <li>Drink water throughout the day.</li>
+            <li>Have a balanced dinner.</li>
+            <li>Get 7–9 hours of sleep.</li>
+        </ul>
+    </div>
+
+    <!-- 7. PLACEHOLDER -->
+    <div class="box">
+        <h2>7. My Healthy Lifestyle Journal</h2>
+
+        <p>Enter your name:</p>
+
+        <input
+            type="text"
+            placeholder="Enter your name here"
+            aria-label="Your name"
+        >
+    </div>
+
+    <!-- BONUS -->
+    <div class="box">
+        <h2 class="underline">Bonus: Healthy Lifestyle Habits</h2>
+
+        <ul class="foods">
+            <li>Walk regularly.</li>
+            <li>Exercise according to your fitness level.</li>
+            <li>Maintain a consistent sleep schedule.</li>
+            <li>Manage stress.</li>
+            <li>Follow a balanced diet consistently.</li>
+        </ul>
+    </div>
+
+    <!-- KEY POINTS -->
+    <div class="box">
+        <h2>Key Points to Remember</h2>
+
+        <ul>
+            <li><code>::before</code> adds content before an element.</li>
+            <li><code>::after</code> adds content after an element.</li>
+            <li><code>::first-letter</code> styles the first letter.</li>
+            <li><code>::first-line</code> styles the first line.</li>
+            <li><code>::selection</code> styles selected text.</li>
+            <li><code>::marker</code> styles list bullets.</li>
+            <li><code>::placeholder</code> styles input hint text.</li>
+        </ul>
+    </div>
+
+</body>
+</html>

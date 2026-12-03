@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow & Grow - Healthy Lifestyle</title>
+
+    <style>
+        /* ---------- COMMON STYLING ---------- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            background: #f7f8ef;
+            color: #344438;
+            max-width: 900px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #376b4c;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #477a58;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #8b9c83;
+            margin-bottom: 30px;
+        }
+
+        .box {
+            background: white;
+            border: 1px solid #d9e7d5;
+            border-radius: 16px;
+            padding: 22px;
+            margin-bottom: 22px;
+            box-shadow: 0 5px 15px rgba(60, 100, 60, 0.07);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #dff2df, #fff1df);
+            text-align: center;
+            padding: 35px 20px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            color: #526b55;
+        }
+
+        .emoji {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e8f4e5;
+            color: #477a58;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin: 4px;
+        }
+
+        /* ---------- 1. ::BEFORE ---------- */
+        .tip::before {
+            content: "Healthy Tip: ";
+            color: #26834b;
+            font-weight: bold;
+        }
+
+        /* ---------- 2. ::AFTER ---------- */
+        .required::after {
+            content: " ★";
+            color: #e7a43a;
+            font-weight: bold;
+        }
+
+        /* ---------- 3. ::FIRST-LETTER ---------- */
+        .drop-cap::first-letter {
+            font-size: 48px;
+            font-weight: bold;
+            color: #e28b75;
+            float: left;
+            line-height: 1;
+            margin-right: 8px;
+        }
+
+        /* ---------- 4. ::FIRST-LINE ---------- */
+        .intro::first-line {
+            font-weight: bold;
+            color: #a05c80;
+        }
+
+        /* ---------- 5. ::SELECTION ---------- */
+        .highlight::selection {
+            background: #f5c9d8;
+            color: #713a59;
+        }
+
+        /* ---------- 6. ::MARKER ---------- */
+        .food-list li::marker {
+            color: #e28b75;
+            font-size: 21px;
+        }
+
+        /* ---------- 7. ::PLACEHOLDER ---------- */
+        input::placeholder {
+            color: #8aab8d;
+            font-style: italic;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #c5d9c2;
+            border-radius: 9px;
+            font-size: 15px;
+            margin-top: 10px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #5c986b;
+        }
+
+        /* ---------- BONUS: ::AFTER ---------- */
+        .underline::after {
+            content: "";
+            display: block;
+            width: 75px;
+            height: 5px;
+            background: #e6ad91;
+            border-radius: 10px;
+            margin-top: 5px;
+        }
+
+        /* ---------- MEAL CARDS ---------- */
+        .meal {
+            background: #f5faf2;
+            padding: 15px;
+            border-radius: 12px;
+            margin: 12px 0;
+            border-left: 5px solid #8dbb91;
+        }
+
+        .meal h3 {
+            color: #477a58;
+            margin-bottom: 5px;
+        }
+
+        .meal-time {
+            color: #c27d68;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* ---------- HYDRATION ---------- */
+        .water {
+            background: #edf7fb;
+            border-left: 5px solid #75b6d1;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            text-align: center;
+            color: #82917f;
+            padding: 20px;
+        }
+
+        /* ---------- RESPONSIVE DESIGN ---------- */
+        @media (max-width: 600px) {
+            body {
+                padding: 13px;
+            }
+
+            h1 {
+                font-size: 27px;
+            }
+
+            .box {
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <div class="emoji">🥑 🌸 ✨</div>
+        <h1>Glow & Grow</h1>
+        <p><strong>Healthy Body • Glowing Skin • Happy Mind</strong></p>
+        <p>Your daily guide to eating healthy and feeling beautiful.</p>
+
+        <span class="tag">Eat Healthy</span>
+        <span class="tag">Stay Fit</span>
+        <span class="tag">Love Yourself</span>
+    </div>
+
+    <!-- INTRODUCTION -->
+    <div class="box">
+        <h2>🌷 Welcome to Your Healthy Lifestyle</h2>
+
+        <p class="drop-cap">
+            A healthy lifestyle starts with balanced nutrition,
+            regular movement, good sleep and self-care.
+            Eating a variety of nutritious foods supports your
+            energy, overall health and skin.
+        </p>
+    </div>
+
+    <!-- 1. BREAKFAST -->
+    <div class="box">
+        <h2>🍓 1. Healthy Breakfast</h2>
+
+        <div class="meal">
+            <span class="meal-time">8:00 AM - 9:00 AM</span>
+            <h3>Start Your Day Right</h3>
+            <p>🥣 Vegetable oats or vegetable poha</p>
+            <p>🥛 A glass of milk or plain curd</p>
+            <p>🍎 One seasonal fruit</p>
+        </div>
+
+        <p class="tip">
+            Never skip meals just to lose weight. A balanced
+            breakfast can help you stay energetic.
+        </p>
+    </div>
+
+    <!-- 2. LUNCH -->
+    <div class="box">
+        <h2>🥗 2. Nutritious Lunch</h2>
+
+        <div class="meal">
+            <span class="meal-time">1:00 PM - 2:00 PM</span>
+            <h3>Balanced Lunch Plate</h3>
+            <p>🍚 Rice or 2 chapatis</p>
+            <p>🥣 One bowl of dal</p>
+            <p>🥦 Seasonal vegetables</p>
+            <p>🥒 Cucumber and carrot salad</p>
+            <p>🥛 A bowl of curd</p>
+        </div>
+
+        <p class="tip">
+            Include protein, vegetables and whole grains
+            in your lunch.
+        </p>
+    </div>
+
+    <!-- 3. EVENING SNACK -->
+    <div class="box">
+        <h2>🍇 3. Evening Healthy Snacks</h2>
+
+        <div class="meal">
+            <span class="meal-time">5:00 PM - 6:00 PM</span>
+            <h3>Smart Snacking</h3>
+            <p>🌰 A handful of almonds and walnuts</p>
+            <p>🍊 One seasonal fruit</p>
+            <p>🫘 Roasted chana</p>
+            <p>🥛 Greek yogurt</p>
+        </div>
+
+        <p class="tip">
+            Choose nourishing snacks instead of eating
+            packaged junk food every day.
+        </p>
+    </div>
+
+    <!-- 4. DINNER -->
+    <div class="box">
+        <h2>🌙 4. Healthy Dinner</h2>
+
+        <div class="meal">
+            <span class="meal-time">8:30 PM - 9:30 PM</span>
+            <h3>Light & Nutritious Dinner</h3>
+            <p>🫓 2 chapatis</p>
+            <p>🧀 Paneer or dal</p>
+            <p>🥕 Cooked vegetables</p>
+            <p>🥗 Fresh salad</p>
+        </div>
+
+        <p class="tip">
+            Eat a satisfying dinner and avoid going to bed hungry.
+        </p>
+    </div>
+
+    <!-- 5. GLOWING SKIN FOODS -->
+    <div class="box">
+        <h2>✨ 5. Foods for Healthy Glowing Skin</h2>
+
+        <p class="intro">
+            Healthy skin needs proper nutrition and hydration.
+            Include colourful fruits, vegetables and healthy fats
+            in your everyday diet.
+        </p>
+
+        <ul class="food-list">
+            <li>🍊 Oranges - Vitamin C</li>
+            <li>🥕 Carrots - Beta-carotene</li>
+            <li>🍅 Tomatoes - Lycopene</li>
+            <li>🥑 Avocado - Healthy fats</li>
+            <li>🌰 Almonds - Vitamin E</li>
+            <li>🥬 Spinach - Folate and nutrients</li>
+            <li>🍓 Guava - Vitamin C</li>
+        </ul>
+    </div>
+
+    <!-- 6. FITNESS -->
+    <div class="box">
+        <h2>💪 6. Daily Fitness Habits</h2>
+
+        <ul class="food-list">
+            <li>Walk regularly throughout the day.</li>
+            <li>Try strength training 2-3 times a week.</li>
+            <li>Practice yoga or stretching.</li>
+            <li>Take the stairs whenever practical.</li>
+            <li>Get 7-9 hours of sleep.</li>
+            <li>Stay consistent with your routine.</li>
+        </ul>
+    </div>
+
+    <!-- 7. WATER -->
+    <div class="box">
+        <h2>💧 7. Hydration Goals</h2>
+
+        <div class="water">
+            <h3>Water is your daily friend!</h3>
+            <p>Drink water regularly throughout the day.</p>
+            <p>Eat water-rich foods like cucumber, watermelon
+               and oranges.</p>
+            <p>Adjust your fluid intake according to your activity,
+               climate and thirst.</p>
+        </div>
+    </div>
+
+    <!-- 8. IMPORTANT REMINDERS -->
+    <div class="box">
+        <h2 class="underline">🌼 Golden Rules for a Healthy Life</h2>
+
+        <ul class="food-list">
+            <li>Eat a variety of nutritious foods.</li>
+            <li>Include protein in every main meal.</li>
+            <li>Limit sugary drinks and excess junk food.</li>
+            <li>Don't follow crash diets.</li>
+            <li>Maintain a regular sleep schedule.</li>
+            <li>Be patient with your fitness journey.</li>
+        </ul>
+    </div>
+
+    <!-- 9. PERSONAL GOAL -->
+    <div class="box">
+        <h2>📝 My Healthy Lifestyle Journal</h2>
+
+        <p class="required">Your Name</p>
+        <input type="text" placeholder="Enter your name">
+
+        <p class="required" style="margin-top:15px;">
+            Your Fitness Goal
+        </p>
+        <input type="text" placeholder="Write your fitness goal">
+
+        <p class="required" style="margin-top:15px;">
+            Your Daily Healthy Habit
+        </p>
+        <input type="text" placeholder="Example: Walk 30 minutes">
+    </div>
+
+    <!-- MOTIVATION -->
+    <div class="box">
+        <h2>💗 A Little Motivation</h2>
+
+        <p class="highlight">
+            Don't aim to be perfect. Aim to be consistent.
+            A healthy body, beautiful skin and a confident mind
+            are built through small habits every single day.
+        </p>
+    </div>
+
+    <footer>
+        <h3>🌸 Glow Naturally, Live Beautifully 🌸</h3>
+        <p>Made with love for a healthier you!</p>
+        <p>Eat Well • Move More • Sleep Better</p>
+    </footer>
+
+</body>
+</html>
